@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  /* Semantic status colors (DESIGN.md) */
+  --color-success: #1F6F4E;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D6F2E4;
+  --color-on-success-container: #0B3B27;
+
+  --color-warning: #9A5B13;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FCE8CC;
+  --color-on-warning-container: #4A2900;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  /* Core light palette (Warm Ivory & Terracotta) */
+  --color-primary: #973319;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #B84A2E;
+  --color-on-primary-container: #FFECE8;
+
+  --color-secondary: #2B685A;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #AEECD9;
+  --color-on-secondary-container: #00382D;
+
+  --color-background: #FCF9F5;
+  --color-on-background: #1C1C1A;
+  --color-surface: #FCF9F5;
+  --color-surface-dim: #DCDAD6;
+  --color-surface-bright: #FCF9F5;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F6F3EF;
+  --color-surface-container: #F0EDE9;
+  --color-surface-container-high: #EAE8E4;
+  --color-surface-container-highest: #E5E2DE;
+  --color-on-surface: #1C1C1A;
+  --color-surface-variant: #FBDCD4;
+  --color-on-surface-variant: #57423D;
+  --color-outline: #7A655F;
+  --color-outline-variant: #E2DCD5;
+  --color-inverse-surface: #31302E;
+  --color-inverse-on-surface: #F3F0EC;
+
+  /* Typography */
+  --font-display: "Alata", system-ui, sans-serif;
+  --font-sans: "Commissioner", system-ui, -apple-system, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+  }
+}
+
+/* Subtle horizontal scrollbar hide for chip strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Tabular numeric alignment for attendance ratios & percentages */
+.tabular-nums-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}

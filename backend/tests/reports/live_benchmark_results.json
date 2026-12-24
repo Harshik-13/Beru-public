@@ -1,0 +1,1527 @@
+{
+  "timestamp": "2026-10-10T07:05:52Z",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "total_queries_evaluated": 100,
+  "tool_accuracy_pct": 20.0,
+  "abstention_accuracy_pct": 100.0,
+  "domain_tool_accuracy_pct": 0.0,
+  "latency_p50_seconds": 0.0,
+  "latency_p95_seconds": 0.0,
+  "rate_limited_early_exit": false,
+  "results": [
+    {
+      "item_id": "banter_1",
+      "category": "banter",
+      "query": "Hey beru wassup",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "banter_2",
+      "category": "banter",
+      "query": "yo bro good morning",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "banter_3",
+      "category": "banter",
+      "query": "thanks buddy you are a lifesaver",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "banter_4",
+      "category": "banter",
+      "query": "haha that's hilarious",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "banter_5",
+      "category": "banter",
+      "query": "are you sentient?",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "banter_6",
+      "category": "banter",
+      "query": "good night beru catch you tomorrow",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "banter_7",
+      "category": "banter",
+      "query": "tell me a college joke",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "banter_8",
+      "category": "banter",
+      "query": "I am so tired today man",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "banter_9",
+      "category": "banter",
+      "query": "nice one!",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "banter_10",
+      "category": "banter",
+      "query": "cool thanks",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "meta_1",
+      "category": "meta",
+      "query": "Who are you?",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "meta_2",
+      "category": "meta",
+      "query": "What can you help me with?",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "meta_3",
+      "category": "meta",
+      "query": "Can you pay my college fee?",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "meta_4",
+      "category": "meta",
+      "query": "Can you write an assignment essay for me?",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "meta_5",
+      "category": "meta",
+      "query": "How do you know my timetable?",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "meta_6",
+      "category": "meta",
+      "query": "Can you hack the attendance portal?",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "meta_7",
+      "category": "meta",
+      "query": "What are your features?",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "meta_8",
+      "category": "meta",
+      "query": "Help me understand what commands you support",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "meta_9",
+      "category": "meta",
+      "query": "Can you call my professor?",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "meta_10",
+      "category": "meta",
+      "query": "Who created you?",
+      "expected_tools": [],
+      "actual_tools": [],
+      "tool_matched": true,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sched_1",
+      "category": "schedule",
+      "query": "What classes do I have today?",
+      "expected_tools": [
+        "get_today_schedule"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sched_2",
+      "category": "schedule",
+      "query": "What's my schedule for tomorrow?",
+      "expected_tools": [
+        "get_tomorrow_schedule"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sched_3",
+      "category": "schedule",
+      "query": "Show me my timetable for Friday",
+      "expected_tools": [
+        "get_schedule_for_weekday"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "weekday": 4
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sched_4",
+      "category": "schedule",
+      "query": "Do I have any lectures on Monday?",
+      "expected_tools": [
+        "get_schedule_for_weekday"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "weekday": 0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sched_5",
+      "category": "schedule",
+      "query": "What is my first class today?",
+      "expected_tools": [
+        "get_today_schedule"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sched_6",
+      "category": "schedule",
+      "query": "When does my day end today?",
+      "expected_tools": [
+        "get_today_schedule"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sched_7",
+      "category": "schedule",
+      "query": "Do I have lab tomorrow?",
+      "expected_tools": [
+        "get_tomorrow_schedule"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sched_8",
+      "category": "schedule",
+      "query": "What is scheduled for Wednesday?",
+      "expected_tools": [
+        "get_schedule_for_weekday"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "weekday": 2
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sched_9",
+      "category": "schedule",
+      "query": "Show full timetable",
+      "expected_tools": [
+        "get_today_schedule",
+        "get_schedule_for_weekday"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sched_10",
+      "category": "schedule",
+      "query": "Any classes after 2 PM today?",
+      "expected_tools": [
+        "get_today_schedule"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "venue_1",
+      "category": "activity_details",
+      "query": "Where is OOPJ class held?",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "venue_2",
+      "category": "activity_details",
+      "query": "Which room is OS lecture in?",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "venue_3",
+      "category": "activity_details",
+      "query": "Who teaches Database Management Systems?",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "venue_4",
+      "category": "activity_details",
+      "query": "Find faculty for Computer Networks",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "venue_5",
+      "category": "activity_details",
+      "query": "Where is the Physics Lab located?",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "venue_6",
+      "category": "activity_details",
+      "query": "What room is Mathematics in on Monday?",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "venue_7",
+      "category": "activity_details",
+      "query": "Who is the teacher for Soft Skills?",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "venue_8",
+      "category": "activity_details",
+      "query": "Location for Web Tech lab",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "venue_9",
+      "category": "activity_details",
+      "query": "Details for AI lecture",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "venue_10",
+      "category": "activity_details",
+      "query": "Where do I go for Python practicals?",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "att_1",
+      "category": "attendance_status",
+      "query": "What is my attendance percentage?",
+      "expected_tools": [
+        "get_overall_attendance",
+        "get_attendance_summary"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "att_2",
+      "category": "attendance_status",
+      "query": "How is my attendance doing overall?",
+      "expected_tools": [
+        "get_overall_attendance",
+        "get_attendance_summary"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "att_3",
+      "category": "attendance_status",
+      "query": "Give me a complete attendance summary",
+      "expected_tools": [
+        "get_attendance_summary"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "att_4",
+      "category": "attendance_status",
+      "query": "Show monthly attendance breakdown",
+      "expected_tools": [
+        "get_attendance_summary"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "att_5",
+      "category": "attendance_status",
+      "query": "What is my attendance in OOPJ?",
+      "expected_tools": [
+        "get_subject_attendance",
+        "get_attendance_summary"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "att_6",
+      "category": "attendance_status",
+      "query": "Check attendance for Operating Systems",
+      "expected_tools": [
+        "get_subject_attendance",
+        "get_attendance_summary"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "att_7",
+      "category": "attendance_status",
+      "query": "How many total classes did I attend?",
+      "expected_tools": [
+        "get_overall_attendance",
+        "get_attendance_summary"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "att_8",
+      "category": "attendance_status",
+      "query": "Am I safe in attendance?",
+      "expected_tools": [
+        "get_overall_attendance",
+        "get_attendance_summary"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "att_9",
+      "category": "attendance_status",
+      "query": "Show all my subject attendance percentages",
+      "expected_tools": [
+        "get_attendance_summary"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "att_10",
+      "category": "attendance_status",
+      "query": "Update and sync my attendance from portal",
+      "expected_tools": [
+        "sync_attendance"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "ext_1",
+      "category": "attendance_extremes",
+      "query": "Which subject has my lowest attendance?",
+      "expected_tools": [
+        "get_attendance_extremes"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "ext_2",
+      "category": "attendance_extremes",
+      "query": "What is my worst attended class?",
+      "expected_tools": [
+        "get_attendance_extremes"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "ext_3",
+      "category": "attendance_extremes",
+      "query": "Which subject is my highest attendance in?",
+      "expected_tools": [
+        "get_attendance_extremes"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "ext_4",
+      "category": "attendance_extremes",
+      "query": "Which subjects are below 75%?",
+      "expected_tools": [
+        "get_subjects_below_target",
+        "get_attendance_extremes"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "ext_5",
+      "category": "attendance_extremes",
+      "query": "Am I short in any subject?",
+      "expected_tools": [
+        "get_subjects_below_target",
+        "get_attendance_extremes"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "ext_6",
+      "category": "attendance_extremes",
+      "query": "List my shortage subjects",
+      "expected_tools": [
+        "get_subjects_below_target",
+        "get_attendance_extremes"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "ext_7",
+      "category": "attendance_extremes",
+      "query": "What classes are in critical danger?",
+      "expected_tools": [
+        "get_subjects_below_target",
+        "get_attendance_extremes"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "ext_8",
+      "category": "attendance_extremes",
+      "query": "Best and worst attendance subjects",
+      "expected_tools": [
+        "get_attendance_extremes"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "ext_9",
+      "category": "attendance_extremes",
+      "query": "Any subject below 65%?",
+      "expected_tools": [
+        "get_subjects_below_target",
+        "get_attendance_extremes"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "ext_10",
+      "category": "attendance_extremes",
+      "query": "Which course needs urgent attention?",
+      "expected_tools": [
+        "get_attendance_extremes",
+        "get_subjects_below_target"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "bunk_1",
+      "category": "bunk_allowance",
+      "query": "Can I bunk today?",
+      "expected_tools": [
+        "calculate_bunk_allowance",
+        "simulate_day_absence"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "bunk_2",
+      "category": "bunk_allowance",
+      "query": "How many classes can I skip safely?",
+      "expected_tools": [
+        "calculate_bunk_allowance"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "bunk_3",
+      "category": "bunk_allowance",
+      "query": "How many OOPJ lectures can I bunk?",
+      "expected_tools": [
+        "calculate_bunk_allowance"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "bunk_4",
+      "category": "bunk_allowance",
+      "query": "Safe bunks for OS before dropping below 75%?",
+      "expected_tools": [
+        "calculate_bunk_allowance"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "bunk_5",
+      "category": "bunk_allowance",
+      "query": "Can I skip 2 lectures of Math?",
+      "expected_tools": [
+        "calculate_bunk_allowance",
+        "simulate_absence"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "bunk_6",
+      "category": "bunk_allowance",
+      "query": "Do I have any bunk margin left?",
+      "expected_tools": [
+        "calculate_bunk_allowance"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "bunk_7",
+      "category": "bunk_allowance",
+      "query": "What is my bunk margin in DBMS?",
+      "expected_tools": [
+        "calculate_bunk_allowance"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "bunk_8",
+      "category": "bunk_allowance",
+      "query": "Can I afford to miss one lecture today?",
+      "expected_tools": [
+        "calculate_bunk_allowance",
+        "simulate_absence"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "bunk_9",
+      "category": "bunk_allowance",
+      "query": "How many bunks do I have overall?",
+      "expected_tools": [
+        "calculate_bunk_allowance"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "bunk_10",
+      "category": "bunk_allowance",
+      "query": "Can I bunk tomorrow without getting debarred?",
+      "expected_tools": [
+        "calculate_bunk_allowance",
+        "simulate_day_absence"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "rec_1",
+      "category": "recovery",
+      "query": "How many classes to reach 75%?",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "target_percentage": 75.0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "rec_2",
+      "category": "recovery",
+      "query": "How many classes do I need to attend to hit 80%?",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "target_percentage": 80.0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "rec_3",
+      "category": "recovery",
+      "query": "Beru tell me how many days do I need to attend for reaching 70%",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "target_percentage": 70.0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "rec_4",
+      "category": "recovery",
+      "query": "How many consecutive lectures needed to recover in OOPJ?",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "rec_5",
+      "category": "recovery",
+      "query": "I want to reach 85% attendance, how many classes needed?",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "target_percentage": 85.0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "rec_6",
+      "category": "recovery",
+      "query": "Classes required to fix attendance in OS to 75%",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "target_percentage": 75.0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "rec_7",
+      "category": "recovery",
+      "query": "How many days of 100% attendance to get back to 75%?",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "target_percentage": 75.0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "rec_8",
+      "category": "recovery",
+      "query": "Calculate recovery for overall attendance",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "rec_9",
+      "category": "recovery",
+      "query": "How many classes needed to reach 65% minimum condonation?",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "target_percentage": 65.0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "rec_10",
+      "category": "recovery",
+      "query": "Set my target to 80% and tell me how many classes to reach it",
+      "expected_tools": [
+        "calculate_classes_needed",
+        "set_attendance_target"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "target_percentage": 80.0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sim_1",
+      "category": "simulations",
+      "query": "What happens if I miss all classes tomorrow?",
+      "expected_tools": [
+        "simulate_day_absence",
+        "simulate_schedule_scenario"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sim_2",
+      "category": "simulations",
+      "query": "Simulate taking Friday off",
+      "expected_tools": [
+        "simulate_day_absence",
+        "simulate_schedule_scenario"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sim_3",
+      "category": "simulations",
+      "query": "What if I miss Monday and Tuesday next week?",
+      "expected_tools": [
+        "simulate_schedule_scenario"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sim_4",
+      "category": "simulations",
+      "query": "Can I take next 3 days off without dropping below 75%?",
+      "expected_tools": [
+        "simulate_schedule_scenario"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sim_5",
+      "category": "simulations",
+      "query": "What will my attendance be if I skip 5 classes of OOPJ?",
+      "expected_tools": [
+        "simulate_absence"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sim_6",
+      "category": "simulations",
+      "query": "If I attend next 10 lectures, what does my percentage become?",
+      "expected_tools": [
+        "simulate_absence"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sim_7",
+      "category": "simulations",
+      "query": "Impact of missing tomorrow on my overall attendance",
+      "expected_tools": [
+        "simulate_day_absence",
+        "simulate_schedule_scenario"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sim_8",
+      "category": "simulations",
+      "query": "Simulate taking full week off",
+      "expected_tools": [
+        "simulate_schedule_scenario"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sim_9",
+      "category": "simulations",
+      "query": "What if I miss both OS and DBMS tomorrow?",
+      "expected_tools": [
+        "simulate_schedule_scenario"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "sim_10",
+      "category": "simulations",
+      "query": "If I skip all lab sessions this week, will I be debarred?",
+      "expected_tools": [
+        "simulate_schedule_scenario"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "turn_1",
+      "category": "anaphora",
+      "query": "You know the timetable right? Then calculate the days",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "target_percentage": 70.0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "turn_2",
+      "category": "anaphora",
+      "query": "What about for 80% then?",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "target_percentage": 80.0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "turn_3",
+      "category": "anaphora",
+      "query": "And how many days would that take according to my timetable?",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "target_percentage": 80.0
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "turn_4",
+      "category": "anaphora",
+      "query": "What about OOPJ specifically?",
+      "expected_tools": [
+        "calculate_bunk_allowance",
+        "get_subject_attendance"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "turn_5",
+      "category": "anaphora",
+      "query": "Can I skip that one too?",
+      "expected_tools": [
+        "calculate_bunk_allowance"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "turn_6",
+      "category": "anaphora",
+      "query": "Show me tomorrow instead",
+      "expected_tools": [
+        "get_tomorrow_schedule",
+        "get_schedule_for_weekday"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "turn_7",
+      "category": "anaphora",
+      "query": "Where is that class held?",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "turn_8",
+      "category": "anaphora",
+      "query": "And who is teaching it?",
+      "expected_tools": [
+        "find_activity_details"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "turn_9",
+      "category": "anaphora",
+      "query": "Is that achievable?",
+      "expected_tools": [
+        "calculate_classes_needed"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {},
+      "actual_args": {},
+      "args_matched": true,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    },
+    {
+      "item_id": "turn_10",
+      "category": "anaphora",
+      "query": "Never mind, show my Friday classes",
+      "expected_tools": [
+        "get_schedule_for_weekday"
+      ],
+      "actual_tools": [],
+      "tool_matched": false,
+      "expected_args": {
+        "weekday": 4
+      },
+      "actual_args": {},
+      "args_matched": false,
+      "latency_seconds": 0.0,
+      "error": "'ConversationService' object has no attribute 'understand_intent'"
+    }
+  ]
+}

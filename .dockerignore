@@ -1,0 +1,35 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# VCS and IDE metadata
+.git
+.gitignore
+.vscode
+.idea
+
+# Python caches, venv, tests
+.venv
+.mypy_cache
+.pytest_cache
+.ruff_cache
+**/__pycache__
+**/*.py[cod]
+backend/tests
+
+# Node / frontend build caches
+frontend/node_modules
+frontend/dist
+frontend/*.tsbuildinfo
+
+# Legacy / local-only directories (NEVER copy into container)
+baileys_sessions
+brain
+storage
+timetablepdf
+docs
+uv.lock

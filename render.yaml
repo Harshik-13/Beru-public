@@ -1,0 +1,53 @@
+services:
+  - type: web
+    name: beru
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: WEB_CONCURRENCY
+        value: "1"
+      - key: DB_ECHO
+        value: "false"
+      - key: TELEGRAM_ENABLED
+        value: "false"
+      - key: LLM_FALLBACK_ENABLED
+        value: "false"
+      - key: PORTAL_SYNC_ENABLED
+        value: "true"
+      - key: PORTAL_BASE_URL
+        sync: false
+      - key: ATTENDANCE_STALE_AFTER_HOURS
+        value: "4"
+      - key: GOOGLE_ALLOWED_HD
+        value: vnrvjiet.in
+      - key: GOOGLE_PILOT_ALLOWED_EMAIL
+        sync: false
+      - key: LLM_PROVIDER
+        value: groq
+      - key: LLM_MODEL
+        value: openai/gpt-oss-120b
+      - key: SECRET_KEY
+        generateValue: true
+      - key: PORTAL_IDENTITY_HMAC_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: PORTAL_CREDENTIAL_ENCRYPTION_KEY
+        sync: false
+      - key: LLM_API_KEY
+        sync: false
+      - key: APP_PUBLIC_ORIGIN
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_REDIRECT_URI
+        sync: false
